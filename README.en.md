@@ -1,3 +1,5 @@
+> **Moved:** this tool now lives in [lordms-devtools](https://github.com/Muhammet0-1/lordms-devtools/tree/main/tools/backupcompare). This repository is archived and no longer updated.
+
 # Backup Compare
 
 [Turkish](README.md) · [Test evidence](TESTING.md)
